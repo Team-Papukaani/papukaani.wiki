@@ -1,4 +1,4 @@
-Tämä on papukaanin kehittäjille tarkoitettu wiki, johon voi lisätä muistiinpanoja ja hyödyllistä tietoa. Oikealla olevassa palkissa näkyy olemassaolevia sivuja. Tarvittaessa tee vapaasti lisää sivuja, tai editoi olemassaolevia sivuja.
+Tämä on papukaanin kehittäjille tarkoitettu wiki, johon voi lisätä muistiinpanoja ja hyödyllistä tietoa. Oikealla olevassa palkissa näkyy olemassaolevia sivuja. Tarvittaessa tee vapaasti lisää sivuja! Voit myös vapaasti muokata olemassaolevia sivuja.
 
 ----
 

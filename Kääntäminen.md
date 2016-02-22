@@ -1,9 +1,11 @@
 * Templateissa käännökset tyylillä `{% trans "Moikka" %}` 
     * Jos templatessa on käännettävää, sen alkupuolella pitää aina olla `{% load i18n %}`
 * Python-koodissa käännökset tyylillä:
+````
     from django.utils.translation import ugettext as _
     # ...
     myMessage = _('Moikka')
+````
 * Javascript-koodissa käännökset tyylillä `var myMessage = gettext('Moikka');` 
 
 Ota mallia valmiista käännöksistä.
@@ -20,8 +22,8 @@ Se kerää .js -tiedostoista.
 
 Sitten editoi käännöstiedostoja, jotka ovat seuraavan näköisissä paikoissa:
 
-    * `papukaaniApp/locale/en/LC_MESSAGES/django.po`   <- template & py -tekstit
-    * `papukaaniApp/locale/en/LC_MESSAGES/djangojs.po`  <- js-tekstit
+* `papukaaniApp/locale/en/LC_MESSAGES/django.po`   <- template & py -tekstit
+* `papukaaniApp/locale/en/LC_MESSAGES/djangojs.po`  <- js-tekstit
 
 Kirjoita käännökset käsin näihin `.po` tiedostoihin (ota mallia vanhoista käännöksistä).
 

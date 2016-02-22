@@ -18,8 +18,8 @@ Yhden testin ajo:
 
 Jos testit eivät mene läpi, vika ei välttämättä ole koodissa. Kokeile seuraavaa:
 
-  1) poista kansiosta `papukaaniApp/migrations/` kaikki migraatiot paitsi "initial"   
-  2) poista tiedosto `db.sqlite3`
-  3) tee `./manage.py migrate`
+  1. poista kansiosta `papukaaniApp/migrations/` kaikki migraatiot paitsi "initial"   
+  2. poista tiedosto `db.sqlite3`  
+  3. tee `./manage.py migrate`
 
 Ja sitten kokeile uudestaan.

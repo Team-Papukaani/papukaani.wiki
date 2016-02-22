@@ -20,6 +20,6 @@ Jos testit eivät mene läpi, vika ei välttämättä ole koodissa. Kokeile seur
 
   1. poista kansiosta `papukaaniApp/migrations/` kaikki migraatiot paitsi "initial"   
   2. poista tiedosto `db.sqlite3`  
-  3. tee `./manage.py migrate`
+  3. tee `./manage.py makemigrations` ja sitten `./manage.py migrate`
 
 Ja sitten kokeile uudestaan.

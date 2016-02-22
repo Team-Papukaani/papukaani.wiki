@@ -2,4 +2,4 @@ Tämä on papukaanin kehittäjille tarkoitettu wiki, johon voi lisätä muistiin
 
 ----
 
-* Ohjeet kehitysympäristön pystyttämisestä ovat tiedostossa [https://github.com/Team-Papukaani/papukaani/blob/master/DEV.md](DEV.md).
+* Ohjeet kehitysympäristön pystyttämisestä ovat tiedostossa [DEV.md](https://github.com/Team-Papukaani/papukaani/blob/master/DEV.md).

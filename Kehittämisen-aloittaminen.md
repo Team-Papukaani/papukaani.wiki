@@ -1,0 +1,1 @@
+Seuraa tiedostossa [DEV.md](https://github.com/Team-Papukaani/papukaani/blob/master/DEV.md) olevia ohjeita.

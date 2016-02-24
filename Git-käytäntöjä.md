@@ -5,4 +5,4 @@ Kun haluat jotain mergetettävän masteriin:
 
 ----
 
-Sitten kun branchi on mergetty masteriin, se **poistetaan** tästä repositoriosta (Branches-näkymän roskakorinapin avulla).
+Sitten kun branchi on mergetty masteriin, on käytäntönä että se **poistetaan** tästä repositoriosta (Branches-näkymän roskakorinapin avulla).

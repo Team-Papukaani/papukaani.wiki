@@ -23,3 +23,14 @@ Jos testit eivät mene läpi, vika ei välttämättä ole koodissa. Kokeile seur
   3. tee `./manage.py makemigrations` ja sitten `./manage.py migrate`
 
 Ja sitten kokeile uudestaan.
+
+----
+
+Coverage-infoa:
+````
+coverage run manage.py test -v 3
+coverage report
+coverage html #tekee coverage-kansion jossa index.html avaa raportin jossa pääsee porautumaan syvemmälle
+coverage erase #poistaa vanhat tulokset
+````
+
